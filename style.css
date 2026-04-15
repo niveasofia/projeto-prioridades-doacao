@@ -1,0 +1,116 @@
+*, *::before, *::after 
+{
+    box-sizing: border-box;
+}
+
+html,
+body
+{
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+    min-height: 100vh;
+}
+
+header,
+footer
+{
+    flex-shrink: 0; /*nunca encolhe*/
+    background-image: linear-gradient(to top, #990202, #f31010, #990202);
+}
+
+.cabecalho
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+}
+
+.cabecalho img
+{
+    width: 50px;
+    margin-left: 10px;
+}
+
+.cabecalho h1
+{
+    color: #fff;
+    font-size: clamp(1.7rem, 3vw, 1.5rem);
+}
+
+.principal
+{
+    display: flex;
+    flex: 1; /*ocupa o espaço restante*/
+    flex-direction: column;
+}
+
+.form
+{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.form div
+{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    flex: 1;            /* cresce para preencher */
+    min-width: 300px;   /* nunca fica menor que isso */
+}
+
+.form label
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form input
+{
+    height: 30px;
+    width: 200px;
+    margin: 10px;
+}
+
+.form button
+{
+    margin: 5px;
+}
+
+#tabela
+{
+    margin-top: 20px;
+}
+
+.rodape
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+}
+
+.rodape img
+{
+    height: 40px;
+}
+
+@media (min-width: 768px) /*largura de tela mínima 768pixels*/
+{
+    main
+    {
+        width: 100%;
+        flex-direction: row;
+    }
+
+    #btnSalvar
+    {
+        width: fit-content; /* botão só ocupa o espaço do texto */
+    }
+}
